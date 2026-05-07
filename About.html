@@ -3,132 +3,323 @@
 <head>
   <meta charset="utf-8">
   <meta http-equiv="x-ua-compatible" content="ie=edge">
-  <title>About - Jay Sunil Upadhyay</title>
-  <meta name="description" content="Jay Sunil Upadhyay - Full Stack Engineer with cloud and AI systems expertise.">
+  <title>About — Jay Sunil Upadhyay</title>
+  <meta name="description" content="About Jay Sunil Upadhyay — Full Stack Engineer with 3+ years building cloud and AI systems.">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0e1018">
+  <meta name="theme-color" content="#08080a">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/revamp.css">
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Geist:wght@300;400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/modern.css">
   <link rel="icon" type="image/png" href="favicon-32x32.png" sizes="32x32">
   <link rel="icon" type="image/png" href="favicon-16x16.png" sizes="16x16">
 </head>
 <body>
+
+  <!-- Loader -->
+  <div class="loader" aria-hidden="true">
+    <div class="loader__brand">JS<em>U</em></div>
+    <div class="loader__count">000</div>
+  </div>
+
+  <!-- Custom cursor -->
+  <div class="cursor" aria-hidden="true"></div>
+  <div class="cursor__dot" aria-hidden="true"></div>
+
+  <!-- Header -->
   <header class="site-header">
-    <div class="wrap nav-wrap">
-      <a class="logo" href="index.html">JSU</a>
-      <nav class="nav">
-        <a href="index.html#projects">Projects</a>
-        <a href="index.html#experiments">Experiments</a>
-        <a href="About.html">About</a>
-        <a href="index.html#contact" class="btn ghost">Contact</a>
+    <div class="wrap nav-row">
+      <a class="nav-logo" href="index.html" data-cursor="hover">
+        <span class="logo-dot"></span>
+        Jay<em style="font-style:italic;color:var(--accent)">.</em>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html#work">/work</a>
+        <a href="index.html#capabilities">/build</a>
+        <a href="#experience">/experience</a>
+        <a href="About.html" class="active">/about</a>
       </nav>
+      <div class="nav-meta">
+        <span class="clock" data-clock>—:—</span>
+        <a class="nav-cta" href="index.html#contact" data-cursor="hover">Let's talk →</a>
+      </div>
     </div>
   </header>
 
   <main>
+
+    <!-- HERO -->
     <section class="hero">
-      <div class="wrap hero-grid">
-        <div class="hero-text">
-          <p class="eyebrow">About</p>
-          <h1>Jay Sunil Upadhyay</h1>
-          <p class="lead">Full stack engineer with 3+ years of experience in Java, Spring Boot, AWS, React, and Salesforce LWC. I build scalable systems and integrate AI to automate workflows and boost performance.</p>
-          <div class="cta">
-            <a class="btn" href="https://drive.google.com/file/d/1fsv_a56NNN_kcR_zIefNheESV6Y3QjDt/view?usp=sharing" target="_blank" rel="noopener">Resume PDF</a>
-            <a class="btn ghost" href="mailto:jayupadhyay0801@gmail.com">Email</a>
-          </div>
-          <div class="meta">
-            <span>Alexandria, VA</span>
-            <span><a href="tel:+18573904201">+1 857-390-4201</a></span>
-            <span><a href="mailto:jayupadhyay0801@gmail.com">jayupadhyay0801@gmail.com</a></span>
-            <span><a href="https://www.linkedin.com/in/jayupadhyay08/" target="_blank" rel="noopener">linkedin.com/in/jayupadhyay08/</a></span>
-          </div>
+      <div class="hero-canvas">
+        <canvas id="neural-canvas"></canvas>
+      </div>
+      <div class="hero-grad"></div>
+
+      <div class="wrap hero-inner">
+        <span class="hero-eyebrow">
+          <span class="dot"></span>
+          About · Full Stack &amp; AI Engineer
+        </span>
+
+        <h1 class="hero-title">
+          <span class="line"><span>Engineer</span></span>
+          <span class="line"><span>who <em>ships</em></span></span>
+          <span class="line"><span>real systems.</span></span>
+        </h1>
+
+        <div class="hero-sub">
+          <p class="role">3+ years · NYL · <strong>NY Metro</strong></p>
+          <p class="hero-lead">I'm Jay. I build cloud-first, AI-enabled platforms — from MCP servers to LWC components — that ship to production and stay there. Comfortable across the stack, sharpest where AI meets enterprise systems.</p>
         </div>
-        <div class="hero-card">
-          <div class="hero-card-inner">
-            <h3>Technical skills</h3>
-            <p class="lead">Languages: Java, Python, TypeScript, SQL, Go, Rust</p>
-            <p class="lead">Frameworks: Spring Boot, React, Node.js, JUnit, Salesforce (LWC, Apex)</p>
-            <p class="lead">Cloud: AWS (Lambda, DynamoDB, S3, Terraform, CodeBuild, CodePipeline, SNS), Azure, Docker, Kubernetes</p>
-            <p class="lead">Data: PostgreSQL, DynamoDB, Oracle, Redis, SOQL, REST APIs, OAuth 2.0, JWT</p>
+
+        <div class="hero-cta">
+          <a class="btn" href="https://drive.google.com/file/d/1fsv_a56NNN_kcR_zIefNheESV6Y3QjDt/view?usp=sharing" target="_blank" rel="noopener" data-cursor="hover">Resume PDF <span class="arrow">↗</span></a>
+          <a class="btn ghost" href="mailto:jayupadhyay0801@gmail.com" data-cursor="hover">Email me</a>
+        </div>
+      </div>
+
+      <div class="hero-meta">
+        <span><span class="key">[loc]</span> Alexandria, VA</span>
+        <span><span class="key">[mail]</span> jayupadhyay0801@gmail.com</span>
+        <span><span class="key">[linkedin]</span> /jayupadhyay08</span>
+      </div>
+
+      <div class="scroll-cue">
+        <span>Scroll</span>
+        <span class="line-anim"></span>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Java</span>
+        <span>Python</span>
+        <span>TypeScript</span>
+        <span>Go</span>
+        <span>Rust</span>
+        <span>Spring Boot</span>
+        <span>React</span>
+        <span>AWS</span>
+        <span>Salesforce</span>
+        <span>Kubernetes</span>
+        <span>Java</span>
+        <span>Python</span>
+        <span>TypeScript</span>
+        <span>Go</span>
+        <span>Rust</span>
+        <span>Spring Boot</span>
+        <span>React</span>
+        <span>AWS</span>
+        <span>Salesforce</span>
+        <span>Kubernetes</span>
+      </div>
+    </div>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="label">01 — toolkit</span>
+          <h2>Tech I work with <em style="font-style:italic;color:var(--accent)">daily</em>.</h2>
+        </div>
+      </div>
+      <div class="wrap">
+        <div class="about-skills reveal">
+          <div class="skill-group">
+            <div class="skill-group__label">Languages</div>
+            <div class="skill-group__list">
+              <span>Java</span><span>Python</span><span>TypeScript</span><span>SQL</span><span>Go</span><span>Rust</span><span>JavaScript</span>
+            </div>
           </div>
-          <div class="hero-orb"></div>
+          <div class="skill-group">
+            <div class="skill-group__label">Frameworks</div>
+            <div class="skill-group__list">
+              <span>Spring Boot</span><span>React</span><span>Node.js</span><span>JUnit</span><span>Salesforce LWC</span><span>Apex</span><span>Drools</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <div class="skill-group__label">Cloud &amp; Infra</div>
+            <div class="skill-group__list">
+              <span>AWS Lambda</span><span>DynamoDB</span><span>S3</span><span>Cognito</span><span>SNS</span><span>Terraform</span><span>CodeBuild</span><span>CodePipeline</span><span>Azure</span><span>Docker</span><span>Kubernetes</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <div class="skill-group__label">Data &amp; Auth</div>
+            <div class="skill-group__list">
+              <span>PostgreSQL</span><span>DynamoDB</span><span>Oracle</span><span>Redis</span><span>SOQL</span><span>REST APIs</span><span>OAuth 2.0</span><span>JWT</span>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
+    <!-- EXPERIENCE -->
     <section id="experience" class="section">
       <div class="wrap">
-        <div class="section-head">
-          <h2>Experience</h2>
-          <p>Focused on AI-driven automation and scalable enterprise systems.</p>
+        <div class="section-head reveal">
+          <span class="label">02 — experience</span>
+          <h2>Where I've <em style="font-style:italic;color:var(--accent)">shipped</em>.</h2>
         </div>
-        <div class="card-grid">
-          <article class="project-card">
-            <div class="project-body">
-              <h3>Full Stack Engineer (Associate)</h3>
-              <p class="lead">New York Life Insurance Company, New York, NY | Aug 2025 - Present</p>
-              <p>Built a Salesforce MCP server to supply context to AWS Bedrock agents, cutting response time by 5-7 seconds. Created AI-powered LWC components with summarization and secure token rotation. Architected an S3 + Cognito + DynamoDB document system with sub-200ms retrieval and 10K+ documents. Built a React/TypeScript rules engine with a Rust backend for business configurability.</p>
+      </div>
+      <div class="wrap">
+        <div class="timeline reveal">
+          <div class="timeline__row">
+            <div class="timeline__date">Aug 2025 — Present <span>New York, NY</span></div>
+            <div class="timeline__role">
+              <h3 class="timeline__title">Full Stack Engineer (Associate)</h3>
+              <span class="timeline__company">New York Life Insurance</span>
+              <p class="timeline__desc">Built a Salesforce MCP server feeding context to AWS Bedrock agents, cutting response time by 5–7s. Shipped AI-powered LWC components with summarization and secure token rotation. Architected an S3 + Cognito + DynamoDB document pipeline with sub-200ms retrieval across 10K+ documents. Built a React/TypeScript rules engine on a Rust backend for full business configurability.</p>
             </div>
-          </article>
-          <article class="project-card">
-            <div class="project-body">
-              <h3>Software Engineer I (Consultant)</h3>
-              <p class="lead">New York Life Insurance Company, New York, NY | Jul 2024 - May 2025</p>
-              <p>Built a React + Spring Boot disability claims system with Salesforce integration to cut manual entry by 80%. Replaced a legacy rules engine with Drools + KIE Server. Implemented ABAC/RBAC across 100+ APIs and reduced response time by 40% using Redis after load testing.</p>
+          </div>
+          <div class="timeline__row">
+            <div class="timeline__date">Jul 2024 — May 2025 <span>New York, NY</span></div>
+            <div class="timeline__role">
+              <h3 class="timeline__title">Software Engineer I (Consultant)</h3>
+              <span class="timeline__company">New York Life Insurance</span>
+              <p class="timeline__desc">React + Spring Boot disability claims with Salesforce integration — cut manual entry by 80%. Replaced legacy rules with Drools + KIE Server. Implemented ABAC/RBAC across 100+ APIs and reduced response time by 40% with Redis after load testing.</p>
             </div>
-          </article>
-          <article class="project-card">
-            <div class="project-body">
-              <h3>Software Engineer Intern</h3>
-              <p class="lead">New York Life Insurance Company, New York, NY | Jul 2023 - Dec 2023</p>
-              <p>Fixed checkout data duplication by refactoring Hibernate sessions. Built an API health monitoring dashboard for 40+ services and a custom data mapper that reduced payload size by 60% and improved response time by 95%.</p>
+          </div>
+          <div class="timeline__row">
+            <div class="timeline__date">Jul 2023 — Dec 2023 <span>New York, NY</span></div>
+            <div class="timeline__role">
+              <h3 class="timeline__title">Software Engineer Intern</h3>
+              <span class="timeline__company">New York Life Insurance</span>
+              <p class="timeline__desc">Fixed checkout duplication via Hibernate session refactor. Built API health dashboard for 40+ services and a custom data mapper that cut payload size by 60% and improved response time by 95%.</p>
             </div>
-          </article>
-          <article class="project-card">
-            <div class="project-body">
-              <h3>Software Engineer</h3>
-              <p class="lead">Shrine Software Services Pvt. Ltd., Ahmedabad, India | Jan 2021 - May 2022</p>
-              <p>Built a WordPress-Salesforce sync with SOQL/REST and Apex jobs, reaching 95%+ test coverage. Led a team to integrate Chargify billing automation and delivered a Spring Boot mapping system that streamlined data updates by 80%.</p>
+          </div>
+          <div class="timeline__row">
+            <div class="timeline__date">Jan 2021 — May 2022 <span>Ahmedabad, India</span></div>
+            <div class="timeline__role">
+              <h3 class="timeline__title">Software Engineer</h3>
+              <span class="timeline__company">Shrine Software Services</span>
+              <p class="timeline__desc">WordPress ↔ Salesforce sync with SOQL/REST and Apex jobs at 95%+ test coverage. Led team integrating Chargify billing automation. Delivered a Spring Boot mapping system that streamlined data updates by 80%.</p>
             </div>
-          </article>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section alt">
-      <div class="wrap split">
-        <div>
-          <h2>Education</h2>
-          <p class="lead">University of Massachusetts Boston | M.S. Computer Science | GPA 3.9/4.0 | May 2024</p>
-          <p class="lead">LDRP-ITR, Kadi Sarva Vishwavidyalaya | B.S. Computer Engineering | GPA 3.62/4.0 | Jul 2021</p>
+    <!-- EDUCATION -->
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="label">03 — education</span>
+          <h2>Where I <em style="font-style:italic;color:var(--accent)">learned</em>.</h2>
         </div>
-        <div>
-          <h2>Projects</h2>
-          <p class="lead"><strong>Find My Vehicle</strong> - OCR-based Spring Boot app with AWS SNS alerts and a scalable recommendation engine using PostgreSQL + S3.</p>
-          <p class="lead"><strong>Boston Fires</strong> - Interactive data story with charts, maps, and a fire safety quiz.</p>
+      </div>
+      <div class="wrap">
+        <div class="education reveal">
+          <div class="edu">
+            <div class="edu__years">2022 — May 2024 · GPA 3.9 / 4.0</div>
+            <h3 class="edu__name">University of Massachusetts <em style="font-style:italic;color:var(--accent)">Boston</em></h3>
+            <p class="edu__detail">M.S. Computer Science</p>
+          </div>
+          <div class="edu">
+            <div class="edu__years">2017 — Jul 2021 · GPA 3.62 / 4.0</div>
+            <h3 class="edu__name">LDRP-ITR · Kadi Sarva <em style="font-style:italic;color:var(--accent)">Vishwavidyalaya</em></h3>
+            <p class="edu__detail">B.S. Computer Engineering</p>
+          </div>
         </div>
       </div>
     </section>
+
+    <!-- HIGHLIGHTED PROJECTS -->
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="label">04 — selected projects</span>
+          <h2>Built outside <em style="font-style:italic;color:var(--accent)">work</em>.</h2>
+        </div>
+      </div>
+      <div class="wrap">
+        <div class="work reveal">
+          <a class="work__row" href="https://github.com/JayUpadhyay-8/FindMyVehicle" target="_blank" rel="noopener" data-preview="img/FindMyVehicle.png" data-cursor="hover">
+            <span class="work__num">001</span>
+            <span class="work__title">Find My <em>Vehicle</em></span>
+            <span class="work__tags"><span>Spring Boot</span><span>AWS SNS</span><span>OCR</span></span>
+            <span class="work__arrow">→</span>
+          </a>
+          <a class="work__row" href="Fire/BostonFires.html" data-preview="Fire/Boston.jpg" data-cursor="hover">
+            <span class="work__num">002</span>
+            <span class="work__title">Boston <em>Fires</em></span>
+            <span class="work__tags"><span>Data Story</span><span>Leaflet</span><span>Charts</span></span>
+            <span class="work__arrow">→</span>
+          </a>
+          <a class="work__row" href="algorithm-visualizer.html" data-cursor="hover">
+            <span class="work__num">003</span>
+            <span class="work__title">MCP Flow <em>Visualizer</em></span>
+            <span class="work__tags"><span>AI</span><span>MCP</span><span>Visualization</span></span>
+            <span class="work__arrow">→</span>
+          </a>
+        </div>
+      </div>
+      <div class="work__preview" aria-hidden="true"></div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section">
+      <div class="wrap">
+        <div class="contact reveal" style="grid-template-columns: 1fr;">
+          <div class="contact__left">
+            <h2 style="font-size:clamp(48px, 8vw, 96px); line-height:0.95; letter-spacing:-0.04em;">Want to <em style="font-style:italic;color:var(--accent)">work together?</em></h2>
+            <p class="lead" style="margin:24px 0;">For full-stack, AI integration, or Salesforce work — I'd love to hear about your project.</p>
+            <div class="hero-cta" style="margin-top:24px;">
+              <a class="btn" href="index.html#contact" data-cursor="hover">Get in touch <span class="arrow">→</span></a>
+              <a class="btn ghost" href="https://drive.google.com/file/d/1fsv_a56NNN_kcR_zIefNheESV6Y3QjDt/view?usp=sharing" target="_blank" rel="noopener" data-cursor="hover">Resume PDF ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
   </main>
 
+  <!-- FOOTER -->
   <footer class="site-footer">
-    <div class="wrap footer-grid">
-      <div>
-        <h3>Jay Sunil Upadhyay</h3>
-        <p>Full Stack Engineer focused on cloud and AI-driven systems.</p>
+    <div class="wrap">
+      <h2 class="footer-display reveal">Jay Sunil <em>Upadhyay</em>.</h2>
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>Sitemap</h4>
+          <a href="index.html#work">Work</a>
+          <a href="index.html#experiments">Experiments</a>
+          <a href="#experience">Experience</a>
+          <a href="index.html#contact">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Projects</h4>
+          <a href="Fire/BostonFires.html">Boston Fires</a>
+          <a href="algorithm-visualizer.html">MCP Visualizer</a>
+          <a href="https://github.com/JayUpadhyay-8/FindMyVehicle" target="_blank" rel="noopener">Find My Vehicle</a>
+        </div>
+        <div class="footer-col">
+          <h4>Social</h4>
+          <a href="https://github.com/JayUpadhyay-8" target="_blank" rel="noopener">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/jayupadhyay08/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a href="mailto:jayupadhyay0801@gmail.com">Email ↗</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <a href="tel:+18573904201">+1 857-390-4201</a>
+          <a>Alexandria, VA</a>
+          <a data-clock>—:— NY</a>
+        </div>
       </div>
-      <div class="footer-links">
-        <a href="index.html">Home</a>
-        <a href="index.html#projects">Projects</a>
-        <a href="index.html#contact">Contact</a>
-      </div>
-      <div class="footer-links">
-        <a href="https://github.com/JayUpadhyay-8" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://www.linkedin.com/in/jayupadhyay08/" target="_blank" rel="noopener">LinkedIn</a>
+      <div class="footer-bottom">
+        <span>© 2026 Jay Sunil Upadhyay. Built with care.</span>
+        <span>v2.0 · revamp-modern-rig</span>
       </div>
     </div>
   </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="js/neural-hero.js"></script>
+  <script src="js/modern-app.js"></script>
 </body>
 </html>
